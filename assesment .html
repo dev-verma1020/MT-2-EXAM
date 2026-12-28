@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Display</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+                 background: linear-gradient(to bottom, #eeeeee 50%, #476fed 50%);
+            margin: 0;
+                 padding: 70px 20px;
+                 min-height: 100vh;
+              box-sizing: border-box;
+            color:     #182447;
+        }
+
+        .container {
+               background-color: white;
+            max-width:     1000px;
+            margin: auto;
+            padding:      25px;
+                box-shadow: 0 10px 20px #0002;
+        }
+
+        .header {
+            display:    flex;
+            justify-content: space-between;
+            align-items:    center;
+            margin-bottom: 25px;
+        }
+
+        .logo {
+            font-size:    28px;
+            font-weight:   bold;
+            color:           #7889a7;
+        }
+
+        input {
+               width: 240px;
+            padding: 10px;
+              background-color: #f0f2f6;
+            border: 1px solid #dddddd;
+                border-radius: 8px;
+        }
+
+        .menu {
+            font-size: 13px;
+            color: #263653;
+        }
+
+        .product {
+               display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .image-box {
+            width: 50%;
+                height: 380px;
+            border: 1px solid #d5dfeb;
+                border-radius:    18px;
+            padding: 20px;
+            display: flex;
+            flex-direction:    column;
+            align-items: center;
+            justify-content:   center;
+        }
+
+        .image-box img {
+              width: 100%;
+              max-width: 380px;
+        }
+
+        .dots {
+            margin-top: 30px;
+            color: #476fed;
+        }
+
+        .details {
+            width: 45%;
+        }
+
+        h1 {
+            font-size: 26px;
+            color: #182447;
+        }
+
+        .description {
+            font-size: 15px;
+            color: #718096;
+            line-height: 1.6;
+        }
+
+        .rating {
+            background-color: #476fed;
+            color: white;
+            padding: 5px 8px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .discount {
+            color: #476fed;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 0;
+        }
+
+        del {
+            font-size: 15px;
+               color: gray;
+        }
+
+        button {
+                 padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+                  cursor: pointer;
+            margin: 3px;
+        }
+
+        .heart {
+            background-color: #dce5f3;
+            color: #476fed;
+        }
+
+        .buy {
+            background-color: #476fed;
+            color: white;
+        }
+
+        .cart {
+            background-color: #dce5f3;
+            color: #476fed;
+        }
+
+        @media (max-width: 700px) {
+            .product {
+                flex-direction: column;
+            }
+
+            .image-box, .details {
+                width: 90%;
+            }
+
+            .header {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="logo">XΛZ</div>
+
+            <input type="search" placeholder="Search products, brands here">
+
+            <div class="menu">
+                English ▾ &nbsp; USD ▾ &nbsp; ♥ &nbsp; 🛒 &nbsp; Hey Naran!
+            </div>
+        </div>
+
+        <div class="product">
+
+            <div class="image-box">
+                <img src="https://imgs.search.brave.com/Fwhmvysak9Zl_7ZCtfxgubz9zdkDxDuQPrAvAxtT9qs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2Y3LzQ4/L2JlL2Y3NDhiZTYx/ZTYzOTk5NWVmNjMz/NzcwZTg1ODM4NTJk/LmpwZw" alt="Mac book ">
+                <div class="dots">● • • •</div>
+            </div>
+
+            <div class="details">
+                <h1>APPLE 2020 MacBook Pro M1<br>8 GB / 512 GB</h1>
+
+                <p class="description">
+                    (8 GB/512 GB SSD/Mac OS Big Sur) MYD92HN/A<br>
+                    (13.3 inch, Space Grey, 1.4 kg)
+                </p>
+
+                <p>
+                    <span class="rating">4.5 ★</span> (23.1k)
+                </p>
+
+                <p class="discount">(43% off)</p>
+
+                <p class="price">
+                    $2100 <del>$3066</del>
+                </p>
+
+                <button class="heart">♥</button>
+                <button class="buy">Buy Now →</button>
+                <button class="cart">Add to Cart 🛒</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
